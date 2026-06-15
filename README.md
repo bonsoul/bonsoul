@@ -70,22 +70,34 @@ I'm a data enthusiast passionate about building **end-to-end data solutions** �
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bonsoul&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="170" />
-  &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bonsoul&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=bonsoul&show_icons=true&theme=tokyonight&hide_border=true&locale=en&layout=compact&langs_count=8" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bonsoul&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-</p>
+<table align="center">
+  <tr>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=bonsoul&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" width="100%" /></td>
+    <td><img src="https://github-readme-stats.vercel.app/api/top-langs?username=bonsoul&show_icons=true&theme=tokyonight&hide_border=true&locale=en&layout=compact&langs_count=8" alt="Top Languages" width="100%" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://streak-stats.demolab.com/?user=bonsoul&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" /></td>
+    <td><img src="https://github-readme-activity-graph.vercel.app/graph?username=bonsoul&theme=tokyo-night&hide_border=true" alt="Contribution Graph" width="100%" /></td>
+  </tr>
+</table>
 
 ---
 
+## 🤝 Contributions
+
+<p align="center">
+  <a href="https://github.com/bonsoul?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?label=Total%20Commits&query=%24.total_count&url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3Abonsoul&style=flat&color=0e75b6&logo=git&logoColor=white" alt="Total Commits" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/bonsoul?tab=overview&org=&q=&type=&language=&sort=">
+    <img src="https://img.shields.io/badge/dynamic/json?label=Pull%20Requests&query=%24.total_count&url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Abonsoul%2Btype%3Apr&style=flat&color=00d4ff&logo=github&logoColor=white" alt="Pull Requests" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/bonsoul?tab=overview&org=&q=&type=&language=&sort=">
+    <img src="https://img.shields.io/badge/dynamic/json?label=Issues&query=%24.total_count&url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Abonsoul%2Btype%3Aissue&style=flat&color=20BEFF&logo=github&logoColor=white" alt="Issues" />
+  </a>
+</p>
 
 ---
 
