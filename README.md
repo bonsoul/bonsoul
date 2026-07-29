@@ -2,6 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00d4ff&height=220&section=header&text=Bonsoul%20Arani&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Scientist%20%7C%20Turning%20Raw%20Data%20into%20Actionable%20Insights&descAlignY=55&descSize=18" alt="header" />
 </p>
 
+<h3 align="center"><i>I tell stories through data.</i></h3>
 <h3 align="center"><i>Dashboards · Pipelines · Models</i></h3>
 
 <p align="center">
@@ -26,7 +27,7 @@ I'm a data enthusiast passionate about building **end-to-end data solutions** �
 - ⚡ Fun fact: **¡Hablo Español!** 🇪🇸
 - ⚽ Liverpool FC fan — *You'll Never Walk Alone* 🙌
 - 🏎️ Formula 1 fan — Team **Max Verstappen** 🏁
-- ♟️ A **GAMBIT** at heart — chess, hiking, swimming, running, lifting
+- ♟️ A **GAMBIT** at heart — chess, hiking 🥾, swimming 🏊, running 🏃, lifting 🏋️
 - 📚 Lover of old classics & literature
 
 ---
