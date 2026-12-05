@@ -12,12 +12,8 @@
 <p align="center">
   <a href="mailto:arani.bosire.data@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-
 <p align="center">
-  <a href="https://github.com/bonsoul?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?label=Commits&query=%24.total_count&url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3Abonsoul&style=flat-square&color=0e75b6&logo=git&logoColor=white" alt="Commits" /></a>
-  <a href="https://github.com/bonsoul?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?label=Pull%20Requests&query=%24.total_count&url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Abonsoul%2Btype%3Apr&style=flat-square&color=00d4ff&logo=github&logoColor=white" alt="Pull Requests" /></a>
 </p>
-
 <br/>
 
 <!-- ═══════════════ ABOUT ═══════════════ -->
